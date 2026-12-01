@@ -1,3 +1,8 @@
+<p align="center">
+  <img alt="Project logo" src="https://file.garden/agWjfQyLHz7P5oua/wumble" width="500">
+</p>
+
+
 ```
 <div align="center">
 <br>
