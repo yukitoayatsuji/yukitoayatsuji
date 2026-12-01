@@ -2,7 +2,10 @@
   <a href="https://colormytree.me/2026/01JF8S8JX2870Z2Z5YMPTNCMCD"><img alt="Project logo" src="https://file.garden/agWjfQyLHz7P5oua/wumble" width="600">
 </p>
 
-
+<p align="center">
+  <a href="https://colormytree.me/2026/01JF8S8JX2870Z2Z5YMPTNCMCD"><img alt="Project logo" src="https://file.garden/agWjfQyLHz7P5oua/ezgif-7cdfe0ad424b7cdf.gif" width="600">
+</p>
+    
 ```
 <div align="center">
 <br>
